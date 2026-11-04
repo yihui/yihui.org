@@ -99,7 +99,7 @@ span.hash-note::before { content: "　# "; }
 .side { padding: 1em 2em; }
 .side > p:first-child { margin-top: 0; }
 .side > p:last-child { margin-bottom: 0; }
-.bg-number, .note-ref:has(+ .side:hover) {
+.bg-number {
   background: var(--bg-body);
   filter: invert(1);
   opacity: .6;
@@ -162,17 +162,22 @@ span.hash-note::before { content: "　# "; }
   .has-sidenotes .main, .has-sidenotes .fullwidth {
     margin-left: 0;
   }
-  .side-right {
-    float: right;
-    clear: right;
+  .side-right, .side-note {
     background: none;
     padding: 0 0 1em 0;
     width: calc(var(--body-width) - var(--text-width) - 2.5rem * 2 - 2rem);
-    margin-right: calc(var(--text-width) + 2.5rem * 2 - var(--body-width));
+    --side-m: calc(var(--text-width) + 2.5rem * 2 - var(--body-width));
   }
-  blockquote .side-right {
-    margin-right: calc(var(--text-width) + 2.5rem * 2 - var(--body-width) - 2rem);
+  .side-right {
+    float: right;
+    clear: right;
+    margin-right: var(--side-m);
   }
+  .sidenotes { position: relative; height: 0; }
+  .side-note { position: absolute; right: var(--side-m); margin: 0; }
+}
+@media only screen and (max-width: 991px) {
+  .side-note[data-dup] { display: none; }
 }
 
 /* paginated pages (pages.js) */
