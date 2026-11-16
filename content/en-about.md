@@ -104,8 +104,9 @@ full list, please see my [vitae](../vitae).
   DataTables
 - [formatR](/formatr/): Format R code automatically
 - [knitr](/knitr/): Dynamic report generation with R
-- [litedown](/litedown/): a lightweight version of R Markdown without Pandoc or
+- [litedown](https://github.com/yihui/litedown/): A lightweight version of R Markdown without Pandoc or
   knitr
+- [lt](https://github.com/yihui/lt/): A grammar of lightweight static and interactive tables for R and beyond based on a JSON spec
 - [printr](/printr/): Some printing methods for **knitr**
 - [Rd2roxygen](/rd2roxygen/): Convert Rd to roxygen documentation
 - [rlp](/rlp/): Write an R package using literate programming techniques
@@ -117,4 +118,4 @@ full list, please see my [vitae](../vitae).
 - [tufte](https://github.com/rstudio/tufte): Tufte styles for R Markdown
   documents
 - [xaringan](https://github.com/yihui/xaringan): presentation ninja
-- [xfun](/xfun/): miscellaneous functions
+- [xfun](https://github.com/yihui/xfun/): miscellaneous functions

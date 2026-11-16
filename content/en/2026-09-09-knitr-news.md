@@ -432,7 +432,7 @@ relying on that silent repair, it will break. Specifically:
 3. **List items with `- ` in YAML.** litedown uses a different YAML syntax than
    standard YAML for lists. Items starting with `- ` at the beginning of a line
    are not supported; see the [litedown YAML
-   syntax](https://yihui.org/litedown/#sec:yaml-syntax) for alternatives.
+   syntax](https://pkg.yihui.org/litedown/book/#sec:yaml-syntax) for alternatives.
 
 For packages using the `knitr::knitr` vignette engine, also update
 `DESCRIPTION` to depend on **litedown** instead of **markdown**, e.g.,

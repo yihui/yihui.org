@@ -7,7 +7,7 @@ slug: html-article
 A couple of weeks ago I wrote about a lightweight HTML presentation format,
 [snap slides](/en/2023/09/snap-slides/). Today I want to briefly introduce a
 simple and lightweight HTML article format. You can find [an example page
-here](https://yihui.org/litedown/), which is also its documentation. You can
+here](https://pkg.yihui.org/litedown/book/), which is also its documentation. You can
 generate an article like this with either the R package **litedown** or Quarto
 or any other tool that can generate HTML output. Under the hood, this article
 format is based on CSS and JS, which can be reused on any web pages.
@@ -45,4 +45,4 @@ Quarto example (in the `text` field).
 The main features of this article format are: side elements (TOC, footnotes,
 sidenotes, and references), full-width elements, floating quotes, margin
 embedding, and appendices. Again, you can read [its
-documentation](https://yihui.org/litedown/#sec:html-articles) to know more.
+documentation](https://pkg.yihui.org/litedown/book/#sec:html-articles) to know more.

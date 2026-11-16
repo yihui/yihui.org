@@ -68,7 +68,7 @@ If you really need paginated output that looks like a printed document, it is
 more achievable from HTML than you'd imagine. I have a small script
 [pages.js](https://github.com/yihui/lite.js/blob/main/js/pages.js) that typesets
 a continuous HTML page into individual pages---you can press `P` (or
-`Ctrl/Cmd + P`) on any page at [yihui.org/litedown/](/litedown/) to see the
+`Ctrl/Cmd + P`) on any page of the [**litedown book**](https://pkg.yihui.org/litedown/book/) to see the
 effect. The result is not perfect, but it is good enough for many use cases, and
 you get to keep all the benefits of HTML along the way. BTW, I handcrafted
 pages.js from scratch in 2024 without AI assistance, and I have to confess that

@@ -11,7 +11,7 @@ Complex nested lists in R can be difficult to explore and understand at a
 glance. The `str()` function is helpful for examining structure, but large
 nested lists can quickly become overwhelming.
 
-While I was writing the [documentation for tabsets](/litedown/#sec:tabsets) in
+While I was writing the [documentation for tabsets](https://pkg.yihui.org/litedown/book/#sec:tabsets) in
 **litedown**, I almost laughed at myself for the support for *nested* tabsets,
 because I had no idea why anyone would want this feature. However, I suddenly
 realized that it can be a very useful tool for exploring nested lists in an
@@ -156,7 +156,7 @@ short.[^2]
 [^2]: I love recursion as much as I hate it as much as I love it as... It's
     elegant and powerful, but also hard to wrap my head around at the beginning.
 
-You may also need to read [the documentation on tabsets](/litedown/#sec:tabsets)
+You may also need to read [the documentation on tabsets](https://pkg.yihui.org/litedown/book/#sec:tabsets)
 in **litedown** to understand the Markdown/HTML structure of tabsets, which is
 the basis for this function.
 

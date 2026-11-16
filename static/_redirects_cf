@@ -6,6 +6,7 @@
 /knitr/js/docco-resize.js https://cdn.jsdelivr.net/npm/@xiee/utils/js/docco-resize.js 301
 /formatR/ /formatr/ 301
 /Rd2roxygen/ /rd2roxygen/ 301
+/xfun/ https://pkg.yihui.org/xfun/ 301
 
 /cn/2018/10/pod/ /cn/2018/10/pot/ 301
 /cn/2018/09/index-zero/ /cn/2018/09/inbox-zero/ 301

@@ -10,11 +10,11 @@ Graphics and Reporting for Statistics*, advised by [Di
 Cook](https://www.dicook.org) and [Heike Hofmann](https://heike.github.io). I
 have developed a series of R packages either seriously or for
 [fun](https://cloud.r-project.org/package=fun) (or both), such as
-[litedown](/litedown/), [knitr](/knitr/), [animation](/animation/),
+[litedown](https://github.com/yihui/litedown/), [lt](https://github.com/yihui/lt), [knitr](/knitr/), [animation](/animation/),
 [bookdown](https://bookdown.org),
 [blogdown](https://github.com/rstudio/blogdown),
 [pagedown](https://github.com/rstudio/pagedown),
-[xaringan](https://slides.yihui.org/xaringan/), and [tinytex](/tinytex/). I
+[xaringan](https://github.com/yihui/xaringan/), and [tinytex](/tinytex/). I
 founded a Chinese website called "[Capital of Statistics](https://cosx.org)" in
 2006, which has grown into a large online community on statistics. I initiated
 the China R conference in 2008. I'm a minimalist in both software development
