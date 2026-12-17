@@ -47,15 +47,6 @@ In short, I wish I could help you, but practically I cannot do it privately. I
 will truly appreciate it if you could use public resources before trying private
 emails or messages.
 
-## Donate
-
-I'm currently working as a contractor without a full-time job. I'll truly
-appreciate your donation to support my writing and open-source software
-development! On most pages of this site, you can find a "Donate" button at the
-bottom to support me if you'd like to. Your contribution helps me cope with
-financial uncertainty better, so I can spend more time on producing high-quality
-content and software.
-
 ## About this site
 
 This site is created with [**blogdown**](https://github.com/rstudio/blogdown)
@@ -104,9 +95,10 @@ full list, please see my [vitae](../vitae).
   DataTables
 - [formatR](/formatr/): Format R code automatically
 - [knitr](/knitr/): Dynamic report generation with R
-- [litedown](https://github.com/yihui/litedown/): A lightweight version of R Markdown without Pandoc or
-  knitr
-- [lt](https://github.com/yihui/lt/): A grammar of lightweight static and interactive tables for R and beyond based on a JSON spec
+- [litedown](https://github.com/yihui/litedown/): A lightweight version of R
+  Markdown without Pandoc or knitr
+- [lt](https://github.com/yihui/lt/): A grammar of lightweight static and
+  interactive tables for R and beyond based on a JSON spec
 - [printr](/printr/): Some printing methods for **knitr**
 - [Rd2roxygen](/rd2roxygen/): Convert Rd to roxygen documentation
 - [rlp](/rlp/): Write an R package using literate programming techniques
@@ -119,3 +111,35 @@ full list, please see my [vitae](../vitae).
   documents
 - [xaringan](https://github.com/yihui/xaringan): presentation ninja
 - [xfun](https://github.com/yihui/xfun/): miscellaneous functions
+
+## Donation
+
+I'm currently working as a contractor without a full-time job. I'll truly
+appreciate your donation to support my writing and open-source software
+development! Your contribution helps me cope with financial uncertainty better,
+so I can spend more time on producing high-quality content and software. You can
+make a donation through methods below.
+
+- Venmo: `@yihui_xie`, or Zelle: `xie@yihui.name`
+
+- Paypal
+
+  - If you have a Paypal account, you can follow the link
+    <https://paypal.me/YihuiXie> or find me on Paypal via my email
+    `xie@yihui.name`. Please choose the payment type as "Family and Friends"
+    (instead of "Goods and Services") to avoid extra fees.
+
+  - If you don't have Paypal, you may donate through [this
+    link](https://www.paypal.com/donate/?business=ZRJDEBSEJEUJY&no_recurring=0&item_name=Thank+you+for+supporting+my+writing+on+https%3A%2F%2Fyihui.org&currency_code=USD)
+    via your debit or credit card. Paypal will charge a fee on my side.
+
+- Other ways:
+
+  | WeChat Pay (微信支付：谢益辉) | Alipay (支付宝：谢益辉) |
+  |:--------------------------------------:|:--------------------------------------:|
+  | ![WeChat Pay QR code](https://db.yihui.org/images/wechat-pay.jpg) | ![Alipay QR code](https://db.yihui.org/images/alipay.jpg) |
+
+When sending money, *please be sure to add a note "gift" or "donation"* if
+possible, so it won't be treated as my taxable income but a genuine gift.
+Needless to say, donation is completely voluntary and I appreciate any amount
+you can give.
