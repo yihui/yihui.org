@@ -8,7 +8,9 @@
     <copyright>{{.}}</copyright>{{end}}{{ if not .Date.IsZero }}
     <lastBuildDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>{{ end }}
     <atom:link href="{{.Permalink}}" rel="self" type="application/rss+xml" />
-    {{ range (first 10 (where (cond .IsHome .Site .Data).Pages.ByDate.Reverse "Params.date" "!=" nil)) }}
+    {{ $pages := where (cond .IsHome .Site .Data).Pages.ByDate.Reverse "File" "!=" nil }}
+    {{ $pages = where $pages "Kind" "!=" "home" }}
+    {{ range (first 10 (where $pages "Date.IsZero" false)) }}
     <item>
       <title>{{ .Title }}</title>
       <link>{{ .Permalink }}</link>

@@ -1,7 +1,14 @@
 {{ define "page-list" }}
 {{ if (or .Params.list_pages (not .Content)) }}
 {{ if .Params.list_pages }}
-  {{ range .RegularPages.ByParam (or .Params.order_by "date" ) }}
+  {{ $pages := .RegularPages }}
+  {{ $order := or .Params.order_by "date" }}
+  {{ if in (slice "date" "title") (lower $order) }}
+  {{ $pages = sort $pages (cond (eq (lower $order) "date") "Date" "Title") }}
+  {{ else }}
+  {{ $pages = $pages.ByParam $order }}
+  {{ end }}
+  {{ range $pages }}
   <p>
     <span>{{ .Date.Format "2006-01-02" }}</span>
     <a href="{{ .RelPermalink }}">{{ .Title | markdownify }} {{ with .Params.subtitle }}<span class='subtitle'> &middot; {{ . | markdownify }} </span>{{ end }}</a>
