@@ -121,6 +121,61 @@ Below is a list of chunk options in **knitr** documented in the format
   expressions, and `eval = -(4:5)` will evaluate all expressions except the
   fourth and fifth.
 
+- `compute`: (`NULL`; logical or character) Whether to route the chunk to an
+  executor registered in the global option `compute.executor`. Use
+  `compute = TRUE` to route to the backend's currently selected compute profile
+  (normally the default profile), or a profile name such as `compute = 'gpu'`.
+  An invalid value warns and evaluates the chunk locally; a routed chunk errors
+  if no executor is registered. For example, **mirai** provides
+  `mirai::register_render()` to register its executor.
+
+  In **mirai**, a compute profile is a name used to select a group of daemons.
+  The name is only a routing label; it does not provision hardware. Run this in
+  R before knitting to the default profile:
+
+  ``` r
+  mirai::daemons(1, cleanup = FALSE)
+  mirai::register_render()
+  knitr::knit("report.Rmd")
+  mirai::daemons(0)
+  ```
+
+  Then add this option to a chunk:
+
+  ```` md
+  ```{r}
+  #| compute: true
+  sum(1:10)
+  ```
+  ````
+
+  To select a named profile instead, register daemons with that name, e.g.,
+  `mirai::daemons(1, .compute = "gpu", cleanup = FALSE)`, and use
+  `#| compute: gpu` in the chunk. The name is only a routing label; configure
+  the daemon for the desired machine or resources separately.
+
+  When a chunk is evaluated, a `NULL` `compute` value runs locally; any other
+  value is sent to the registered executor. With **mirai**, `TRUE` selects the
+  current profile, a non-empty string selects a named profile, and other values
+  (including `FALSE`) error.
+
+  Chunks on the same profile share the worker's global environment, so use a
+  single worker with `cleanup = FALSE` if later chunks need objects created by
+  earlier ones. Worker state is separate from **knitr**'s host-side
+  `knit_global()`. Untagged chunks, inline code, and `eval.after` options remain
+  host-side; routed chunks do not see host-side objects. Each worker must have
+  **knitr** installed.
+
+  Routing also changes some chunk behavior: relative paths and `log.echo` output
+  are handled on the worker, and routed chunks bypass `in_input_dir()` and
+  user-defined `evaluate` hooks. Plots are recorded on the worker and replayed
+  on the host; use the same R and graphics engine versions on both. **knitr**
+  caches routed output on the host, but not objects in the worker's environment.
+  A cache hit skips sending the chunk to the worker and restores no worker state
+  (`cache.vars` does not transfer those objects). Therefore, later routed chunks
+  cannot rely on state from an earlier cached chunk if the worker has not run it
+  in the current session.
+
 ### Text output
 
 - `echo`: (`TRUE`; logical or numeric) Whether to display the source code in the
